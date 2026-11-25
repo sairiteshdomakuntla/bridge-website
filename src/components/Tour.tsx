@@ -160,11 +160,11 @@ function Mock({ kind }: { kind: NonNullable<Act['mockKey']> }) {
 }
 
 const JUMP_TABS = [
-  { label: '01 Clipboard', act: 0 },
-  { label: '02 Files', act: 1 },
-  { label: '03 Camera', act: 2 },
-  { label: '04 Remote', act: 3 },
-  { label: '05 Texts', act: 4 },
+  { label: 'Clipboard', act: 0 },
+  { label: 'Files', act: 1 },
+  { label: 'Camera', act: 2 },
+  { label: 'Remote', act: 3 },
+  { label: 'Texts', act: 4 },
 ];
 
 function ActMedia({ act, on, muteRef, videoRef, index }: { act: Act; on: boolean; muteRef: (el: HTMLVideoElement | null) => void; videoRef: (i: number, el: HTMLVideoElement | null) => void; index: number }) {
@@ -296,10 +296,8 @@ export default function Tour() {
         <div className="acts-visual">
           <div className="acts-stage">
             <div className="acts-counter" aria-hidden="true">
-              <span className="mono">0{active + 1} / 05</span>
-              <span className="acts-stage-status">
-                <span className="pulse-dot" /> LIVE P2P
-              </span>
+              <span className="mono">{active + 1} of {ACTS.length}</span>
+              <span className="acts-stage-status">{ACTS[active].videoLabel || 'Staged preview'}</span>
               <span className="acts-rail">
                 {ACTS.map((a, i) => (
                   <i key={a.n} className={i <= active ? 'on' : ''} />

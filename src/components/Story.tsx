@@ -17,7 +17,7 @@ export default function Story() {
             <h3>The fix</h3>
             <h4>Bridge closes the gap over your own Wi-Fi.</h4>
             <p>
-              No accounts, no cloud, no cables. Scan one code to pair your
+              No cloud relay, no cables. Scan one code to pair your
               phone and PC, then copy, send, reply and present like they were
               always one device.
             </p>

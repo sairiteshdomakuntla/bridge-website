@@ -57,7 +57,7 @@ export default function Privacy() {
 
           <div className="legal-meta-grid">
             <span className="legal-chip">Application: <b>Bridge</b> (<code>dev.sairitesh.bridge</code>)</span>
-            <span className="legal-chip">Effective Date: <b>September 24, 2026</b></span>
+            <span className="legal-chip">Effective Date: <b>November 25, 2026</b></span>
             <span className="legal-chip">Website: <a className="legal-chip-link" href="https://bridgeconnects.vercel.app">bridgeconnects.vercel.app</a></span>
           </div>
 
@@ -74,10 +74,15 @@ export default function Privacy() {
         <div className="legal-callout">
           <h4>Core Architectural Principle: Local-First, Peer-to-Peer Communication</h4>
           <p>
-            Bridge is built from the ground up without cloud servers. All synchronization between your Android device
-            and your Windows PC takes place <b>directly across your own local Wi-Fi network</b> using end-to-end
-            <b> AES-256-GCM encryption</b>. We do not operate external relay servers, remote databases, or cloud brokers.
-            Your notifications, clipboard items, camera feed, and files never leave your private local network.
+            All synchronization between your Android device and your Windows PC takes place <b>directly across your own
+            local Wi-Fi network</b> using end-to-end <b>AES-256-GCM encryption</b>. We do not operate relay servers or
+            cloud brokers for your content. Your notifications, clipboard items, camera feed, and files never leave your
+            private local network.
+          </p>
+          <p>
+            The only information stored online is your <b>Bridge account</b> (your name, email address, and sign-in
+            method), which you create when you first open the Android app. It is held by Google Firebase on our behalf,
+            is never used for advertising, and can be deleted by you at any time (see Section 5).
           </p>
         </div>
 
@@ -106,8 +111,8 @@ export default function Privacy() {
           </p>
           <ul className="legal-list">
             <li><b>Direct Device-to-Device:</b> Communication occurs directly between your devices over your private Local Area Network (LAN).</li>
-            <li><b>Zero Cloud Storage:</b> We operate no remote databases or centralized cloud servers to collect or store your personal data.</li>
-            <li><b>No Account Requirement:</b> Bridge requires no account creation, registration, username, password, phone number, or email to operate.</li>
+            <li><b>No Cloud Storage of Your Content:</b> Your notifications, clipboard, camera stream, and files are never uploaded to any server.</li>
+            <li><b>Minimal Account:</b> The Android app asks you to sign in once, with Google or with an email and password. Your account stores only the identity details listed in Section 3.6. The Windows app requires no sign-in.</li>
             <li><b>Zero Monetization of Data:</b> We do not collect telemetry, profile your usage, or sell any personal information to advertisers or data brokers.</li>
           </ul>
         </section>
@@ -133,6 +138,14 @@ export default function Privacy() {
                 </tr>
               </thead>
               <tbody>
+                <tr>
+                  <td><b>Account Information</b></td>
+                  <td>Name, email address, profile photo URL (Google sign-in only), sign-in method, email verification status, account creation and last sign-in time, app version</td>
+                  <td>Sent over HTTPS to Google Firebase (Authentication and Cloud Firestore), encrypted at rest</td>
+                  <td><b>Processed by Google Firebase</b> as our service provider only; never sold or shared for advertising</td>
+                  <td>Signing you in, securing your account, and attaching future features or subscriptions to it</td>
+                  <td>Until you delete your account (in the app or via our deletion page)</td>
+                </tr>
                 <tr>
                   <td><b>Notifications</b></td>
                   <td>Notification title, text, app package name, and action triggers</td>
@@ -226,6 +239,13 @@ export default function Privacy() {
             <p><b>Information Accessed:</b> Incoming peer ring command from your paired PC.</p>
             <p><b>Functionality:</b> Triggers an audible ring and full-screen alarm screen on your phone to help you locate it when misplaced, even if the device is set to silent or locked.</p>
           </div>
+
+          <div className="legal-card">
+            <h3>6. Account Information</h3>
+            <p><b>Information Collected:</b> When you sign in on the Android app we receive your name, email address, and (for Google sign-in) your Google profile photo URL. We also store your sign-in method, whether your email is verified, when the account was created and last signed in, and the app version. If you use email sign-in, your password is handled by Google Firebase Authentication and is never visible to us.</p>
+            <p><b>Functionality:</b> Identifies you across reinstalls and devices, keeps your account secure, and lets future features or subscriptions be attached to your account.</p>
+            <p><b>Handling:</b> Stored by Google Firebase (Authentication and Cloud Firestore) acting as our service provider. Security rules ensure only you can read your own profile. This information is never combined with your clipboard, files, notifications, or camera data, which never leave your local network.</p>
+          </div>
         </section>
 
         {/* Section 4 */}
@@ -276,9 +296,9 @@ export default function Privacy() {
           <div className="legal-card">
             <h3>
               <code>android.permission.INTERNET</code> &amp; <code>android.permission.ACCESS_NETWORK_STATE</code>
-              <span>Local Network Socket Communication</span>
+              <span>Network Communication</span>
             </h3>
-            <p><b>Purpose:</b> Used strictly to detect local Wi-Fi connectivity and establish direct TCP/WebSocket peer connections to your paired PC's local IP address (private RFC1918 subnets: <code>192.168.x.x</code>, <code>10.x.x.x</code>). It is never used to communicate with external cloud servers.</p>
+            <p><b>Purpose:</b> Used to detect local Wi-Fi connectivity and establish direct TCP/WebSocket peer connections to your paired PC's local IP address (private RFC1918 subnets: <code>192.168.x.x</code>, <code>10.x.x.x</code>). The only internet traffic is signing in to and managing your Bridge account with Google Firebase. Your notifications, clipboard, camera stream, and files are never sent to the internet.</p>
           </div>
 
           <div className="legal-card">
@@ -295,38 +315,47 @@ export default function Privacy() {
           <h2><span className="legal-sec-num">05</span> Data Storage, Retention, and Complete Deletion</h2>
           <p>
             We believe you should have complete ownership and control over your data.
-            Because Bridge operates on a local-first model, all user data, configuration, and cryptographic pairing keys
-            reside exclusively on your own devices.
+            Because Bridge operates on a local-first model, your content, configuration, and cryptographic pairing keys
+            reside exclusively on your own devices. Your account information (Section 3.6) is the only data stored online.
           </p>
 
           <p><b>Data Retention Schedule:</b></p>
           <ul className="legal-list">
             <li><b>Ephemeral Data (RAM):</b> Notification mirroring packets, camera video frames, and clipboard sync streams exist only temporarily in volatile memory during active local transmission and are discarded immediately.</li>
             <li><b>Persistent Local Data (Disk):</b> Pairing keys, trusted device IDs, and local app preferences are stored in the protected, sandboxed internal storage of the application and cannot be accessed by other applications.</li>
-            <li><b>Zero Remote Retention:</b> No personal data or user logs are ever uploaded, synchronized, or stored on remote developer servers or third-party cloud infrastructure.</li>
+            <li><b>Account Data (Google Firebase):</b> Your account information is retained while your account exists and is deleted when you delete your account. Firebase may keep encrypted backups for a short period afterwards, as described in Google's own data-retention terms.</li>
+            <li><b>No Remote Retention of Content:</b> Notifications, clipboard items, files, camera frames, and usage logs are never uploaded, synchronized, or stored on remote servers.</li>
           </ul>
 
           <p><b>Step-by-Step Instructions to Delete Your Data:</b></p>
           <ul className="legal-list">
             <li>
-              <b>1. In-App Unpairing:</b> Inside the Bridge Android app, open the paired devices menu and tap <b>"Remove this PC"</b> (or "Unpair").
+              <b>Delete Your Account (in the app):</b> Open Bridge on Android, go to <b>Settings → Account → Delete account</b>.
+              This permanently deletes your account and cloud profile, and erases Bridge's pairing keys and history from that phone.
+            </li>
+            <li>
+              <b>Delete Your Account (without the app):</b> If you no longer have the app installed, request deletion at{' '}
+              <a href="/delete-account">bridgeconnects.vercel.app/delete-account</a>. We delete the account within 30 days and confirm by email.
+            </li>
+            <li>
+              <b>Remove a Paired PC:</b> Inside the Bridge Android app, open the paired devices menu and tap <b>"Remove this PC"</b> (or "Unpair").
               This immediately deletes the cryptographic pairing keys, session tokens, and cached connection details from both devices.
             </li>
             <li>
-              <b>2. Clearing Local App Storage (Android OS):</b> You can delete all local data, cached items, and settings at any time by navigating to:
+              <b>Clear Local App Storage (Android OS):</b> You can delete all local data, cached items, and settings at any time by navigating to:
               <br />
               <code>Android Settings → Apps → Bridge → Storage &amp; cache → Clear Storage (or Clear Data)</code>.
               <br />
               This resets the application completely to its original, freshly installed state.
             </li>
             <li>
-              <b>3. Uninstalling the Application:</b> Uninstalling Bridge from your device permanently removes the application, its sandboxed storage, and all local configuration files.
+              <b>Uninstall the Application:</b> Uninstalling Bridge from your device permanently removes the application, its sandboxed storage, and all local configuration files.
             </li>
             <li>
-              <b>4. No Cloud Deletion Request Required:</b> Because Bridge does not operate user accounts, cloud databases, or remote tracking servers, <b>there is no remote server-side data to delete</b>. Once you clear local storage or uninstall the application, 100% of your data is permanently gone.
+              <b>Note:</b> Uninstalling the app or clearing its storage removes local data only. Your account remains until you delete it using one of the two options above.
             </li>
             <li>
-              <b>5. Deletion Inquiries:</b> If you have any questions or require guidance on data deletion, you can reach out via the contact information below.
+              <b>Deletion Inquiries:</b> If you have any questions or require guidance on data deletion, you can reach out via the contact information below.
             </li>
           </ul>
         </section>
@@ -341,6 +370,7 @@ export default function Privacy() {
             <li><b>No Third-Party Advertising:</b> Bridge contains no commercial advertising SDKs, banner ads, interstitial networks, or monetization frameworks (e.g., No Google AdMob, Unity, AppLovin).</li>
             <li><b>No Analytics or Telemetry:</b> Bridge contains no user behavioral tracking or analytics libraries (e.g., No Firebase Analytics, Mixpanel, Segment, or Adjust).</li>
             <li><b>No Crash Reporting Services:</b> Bridge does not automatically upload crash logs or device metrics to external third-party services.</li>
+            <li><b>Service Provider (Google Firebase):</b> Account sign-in and your account profile are handled by Google Firebase Authentication and Cloud Firestore, operated by Google LLC under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase Data Processing Terms</a>. Google sign-in is also processed under Google's <a href="https://policies.google.com/privacy">Privacy Policy</a>. Firebase receives only the account information in Section 3.6, and we use no other Firebase products (no Analytics, Crashlytics, or Cloud Messaging).</li>
             <li><b>No Data Sharing or Selling:</b> We do not sell, rent, license, or disclose your personal information to third parties, marketers, or data brokers under any circumstances.</li>
           </ul>
         </section>
@@ -355,6 +385,7 @@ export default function Privacy() {
             <li><b>Asymmetric Key Pairing:</b> Pairing is initiated through a one-time cryptographic handshake via QR code that securely exchanges ephemeral keys between your phone and PC.</li>
             <li><b>Authenticated AES-256-GCM Encryption:</b> All local network packets (notifications, clipboard text, webcam video frames, and file transfers) are encrypted using AES-256-GCM, preventing eavesdropping or tampering even on shared Wi-Fi networks.</li>
             <li><b>Local Subnet Confinement:</b> Communication is restricted to private RFC1918 IP addresses (e.g., <code>192.168.x.x</code>, <code>10.x.x.x</code>). Bridge never exposes listening ports to the public internet.</li>
+            <li><b>Account Security:</b> Sign-in uses Google Firebase Authentication over HTTPS. Passwords are never stored or seen by us, and database rules allow each account to read only its own profile.</li>
             <li><b>Operating System Sandbox:</b> On Android, encryption keys and preferences are stored exclusively inside the application's private sandboxed directory, protected by Android OS security boundaries.</li>
           </ul>
         </section>
@@ -380,6 +411,7 @@ export default function Privacy() {
             <li><b>Granular Feature Toggles:</b> You can selectively enable or disable notification mirroring, clipboard synchronization, or camera streaming within the application settings at any time.</li>
             <li><b>Permission Management:</b> You can grant or revoke any permission (Notification Access, Camera, Local Network) at any time through your Android system settings.</li>
             <li><b>Instant Disconnect:</b> Tapping "Disconnect" or "Remove PC" instantly terminates active socket connections and wipes pairing sessions.</li>
+            <li><b>Account Control:</b> Sign out at any time from <b>Settings → Account</b>, which pauses sync on that phone, or delete your account permanently (Section 5).</li>
           </ul>
         </section>
 

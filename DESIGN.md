@@ -29,69 +29,67 @@ Source: `android-continuity/PROTOCOL.md`, `DECISIONS.md`. Reference only.
 - Needs Windows 10/11 + Android 8.0+.
 - **Do not claim phone-as-microphone.** `mic-signal` is parked in the protocol.
 
+## Principle
+
+Bridge is plumbing people trust. The interface is quiet paper and ink;
+**colour means state**. One system across the website, the Android app
+(`bridge_app/lib/theme/bridge_theme.dart`, `BridgePalette`) and Bridge for
+Windows (`bridge-agent/src/style.css`).
+
 ## Color
 
-Cold luxury direction. One accent, locked across the whole page.
+Ink is the navy of the logo; accent is the logo blue. All text pairings
+are ≥ 4.5:1 on paper, surface and wash.
 
-| Token | Value | Use |
-|---|---|---|
-| `--paper` | `#F2F3F5` | page background (cool silver-grey) |
-| `--surface` | `#FFFFFF` | raised surfaces, inputs |
-| `--wash` | `#E8EAEF` | sunken wells, demo stages, bands |
-| `--ink` | `#0E1116` | primary text, primary buttons, closing panel |
-| `--ink-2` | `#4B5260` | secondary text |
-| `--ink-3` | `#7C8494` | tertiary text, captions |
-| `--line` | `#E0E3E9` | hairlines, borders |
-| `--line-strong` | `#CBCFDA` | borders on hover / emphasis |
-| `--accent` | `#2743E3` | links, live states, focus rings (electric cobalt) |
-| `--accent-deep` | `#1D34B0` | link hover |
-| `--accent-wash` | `#E9EDFE` | accent tint behind live badges |
-| `--ok` | `#1F7A4D` | success checks only |
-| `--bad` | `#B3261E` | errors only |
+| Token | Light | Dark (apps) | Use |
+|---|---|---|---|
+| paper / canvas | `#F4F5F7` | `#0B0F17` | page background |
+| surface | `#FFFFFF` | `#141A26` | groups, inputs |
+| wash / sunken | `#EBEDF1` | `#1B2231` | wells, tracks, tags |
+| line | `#E1E4EA` | `#232B3A` | hairlines |
+| line-strong | `#C9CED8` | `#34405A` | control borders |
+| ink | `#111A2C` | `#E9ECF2` | text, primary buttons |
+| ink-2 | `#475166` | `#A9B1C1` | secondary text |
+| ink-3 | `#5F697C` | `#8B94A6` | captions |
+| accent | `#1D56D1` | `#7FA6FF` | links, focus, selection, progress |
+| ok / live | `#147346` | `#4CCB8A` | connected, success only |
+| warn | `#975400` | `#F0B054` | needs attention |
+| bad / danger | `#B3261E` | `#F38B80` | errors, destructive actions |
 
-Rules: body text is never gray-on-color. Primary buttons are ink.
-No gradients, no glows. Tinted shadows only.
-
-Flutter mapping: `paper 0xFFF2F3F5`, `ink 0xFF0E1116`, `ink2 0xFF4B5260`,
-`ink3 0xFF7C8494`, `line 0xFFE0E3E9`, `accent 0xFF2743E3`.
+Rules: primary buttons are ink (inverted in dark mode). No gradients,
+glows, glass, dot grids or decorative spec labels. Depth comes from 1px
+hairlines; only floating layers (dialogs, menus, the hero product shot)
+get a shadow.
 
 ## Type
 
-Display: **Space Grotesk** (self-hosted variable via Fontsource,
-`font-display: swap`). Headlines only: hero statement, section titles,
-chapter indexes. Tracking `-0.03em`, weight 500–600, `text-wrap: balance`.
-The hero statement is uppercase (Nothing.tech device, deliberate exception);
-everything else is sentence case. No em-dashes.
+**Instrument Sans** everywhere (OFL). Website via
+`@fontsource-variable/instrument-sans`; Android bundles static
+400/500/600/700 instances; Windows bundles the variable woff2. Figures that
+change in place (IPs, %, sizes, counts) use tabular numbers. Sentence case
+everywhere, no all-caps eyebrows, no em-dashes in UI copy.
 
-Body: system stack (`-apple-system, Segoe UI, Roboto…`), 16–18px/1.6,
-max ~65ch. Mono (step numbers, stats, hashes): system mono,
-`tabular-nums` for figures. Sentence case everywhere. No em-dashes.
-
-Scale: hero 52–60/1.02, section 32–36/1.12, chapter 24–28/1.2.
+Scale: website hero 40–64/1.02, section 30–38/1.1. App: display 32,
+title 24, headline 17, body 15, small 13, tag 12.
 
 ## Spacing / layout
 
-4pt base. Page max `1120px`, padding 24 (18 phones). Section rhythm
-120px desktop / 76px phone. Layout families rotate (split, band,
-stacked film, hairline rows). Max 2 zigzag splits in a row. Eyebrows:
-max 1 per 3 sections (hero + trust only).
+4pt base. Website max `1120px`, gutter 24 (18 phones). Android gutter 20,
+28 between groups. Grouped lists (one surface, inset hairline dividers)
+are the default container in the apps; cards are not stacked for their
+own sake.
 
 ## Radius
 
-Documented rule: buttons full-pill, media 18px, disclosures 14px,
-closing panel 28px. Nothing else rounds.
+Tags 6 · controls and buttons 12 (website 12, Windows 8) · groups 16 ·
+sheets and the closing panel 24.
 
 ## Motion
 
-`--ease-out: cubic-bezier(0.22, 1, 0.36, 1)`. Enter 280 ms opacity +
-max 12 px rise, stagger 60 ms. One marquee per page (capability ticker,
-slow, pauses on hover). The film section is scroll-driven storytelling:
-a sticky visual crossfades between acts as the reader scrolls (driven by
-IntersectionObserver, never scroll listeners). Videos autoplay muted loop,
-pause off-screen and when their act is inactive, frozen under
-`prefers-reduced-motion`. Every autoplaying video carries a muted-attribute
-ref for Safari/iOS, which ignore the React muted property. Focus ring:
-3px accent wash.
+`cubic-bezier(0.22, 1, 0.36, 1)`, 160–260 ms, state changes only.
+Nothing loops for decoration (no pulsing dots, marquees or rotating
+headlines); spinners only while work is actually happening. Respect
+`prefers-reduced-motion` / Android "remove animations".
 
 ## Voice
 

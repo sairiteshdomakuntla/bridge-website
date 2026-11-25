@@ -77,7 +77,7 @@ function WaitlistGrid() {
             <li>Join the waitlist with your email. Twenty seconds.</li>
             <li>Install links arrive with your invite</li>
             <li>Install both apps, join the same Wi-Fi, scan once</li>
-            <li>Free during v1. No account. Leave any time.</li>
+            <li>Free during v1. Delete your account any time.</li>
           </ul>
         </div>
       </div>

@@ -13,7 +13,7 @@ export default function Footer() {
               <span>Bridge</span>
             </Link>
             <p>Your phone and PC, finally in sync. Private by design.</p>
-            <p className="foot-version">v{SITE.appVersion} · free · no account</p>
+            <p className="foot-version">v{SITE.appVersion} · free · LAN-only sync</p>
           </div>
           <div className="foot-col">
             <h4>Product</h4>
@@ -49,7 +49,10 @@ export default function Footer() {
         </div>
         <div className="foot-base">
           <span>© 2026 Bridge.</span>
-          <Link to="/privacy">Privacy Policy</Link>
+          <span style={{ display: 'flex', gap: 16, flexWrap: 'wrap' }}>
+            <Link to="/privacy">Privacy Policy</Link>
+            <Link to="/delete-account">Delete account</Link>
+          </span>
         </div>
       </div>
     </footer>

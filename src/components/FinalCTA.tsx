@@ -8,7 +8,7 @@ export default function FinalCTA() {
       <div className="wrap">
         <div className="final reveal">
           <span className="eyebrow">
-            {IS_WAITLIST ? 'Early access · waitlist open' : 'Free · no account · 2-minute setup'}
+            {IS_WAITLIST ? 'Early access · waitlist open' : 'Free · one-tap sign-in · 2-minute setup'}
           </span>
           <h2>
             {IS_WAITLIST ? (

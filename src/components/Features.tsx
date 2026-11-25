@@ -3,7 +3,7 @@ import SectionHead from './SectionHead';
 
 const STATS = [
   { value: '2', unit: ' min', label: 'From install to paired. Scan one code and start.' },
-  { value: '0', unit: '', label: 'Accounts, uploads and trackers. Nothing leaves your Wi-Fi.' },
+  { value: '0', unit: '', label: 'Uploads, ads and trackers. Your content never leaves your Wi-Fi.' },
   { value: '4000', unit: '', label: 'One local port carries everything. That is the whole cloud.' },
   { value: '~15', unit: ' s', label: 'Max-volume ring, even on silent. Plus live battery.' },
 ];
@@ -13,7 +13,7 @@ export default function Features() {
     <section className="block" id="features">
       <div className="wrap">
         <SectionHead
-          heading={<>Small numbers. Big difference.</>}
+          heading={<>The numbers behind it.</>}
         />
         <div className="stats reveal">
           {STATS.map((s) => (

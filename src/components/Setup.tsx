@@ -8,7 +8,7 @@ export default function Setup() {
       <div className="wrap">
         <SectionHead
           heading={<>Up and running in two minutes.</>}
-          desc="If both devices share Wi-Fi, you are done. No accounts, no cables, no tech skills needed."
+          desc="If both devices share Wi-Fi, you are done. Sign in once, scan once. No cables, no tech skills needed."
         />
         <div className="steps reveal">
           <div className="step">

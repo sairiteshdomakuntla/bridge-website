@@ -10,7 +10,7 @@ export const PERMS: Perm[] = [
   {
     perm: 'android.permission.INTERNET + ACCESS_NETWORK_STATE',
     platform: 'android',
-    why: 'Bridge talks to your PC over your local Wi-Fi network (Socket.IO on port 4000). There is no cloud relay, so local networking is the entire transport.',
+    why: 'Bridge talks to your PC over your local Wi-Fi network (Socket.IO on port 4000). There is no cloud relay, so local networking is the entire transport for your content. The internet is used only to sign in to your Bridge account (Google Firebase).',
     when: 'Granted at install. No prompt, but Bridge only ever connects to the IP you pair with via QR.',
     ifDenied: 'Cannot be denied. If your VPN or firewall blocks LAN traffic, pairing will simply fail, and Bridge tells you so.',
   },
@@ -58,7 +58,7 @@ export const FAQS = [
   },
   {
     q: 'Where does my data go? Is this another cloud app?',
-    a: 'No. Everything travels directly between your phone and your PC over your own Wi-Fi. There is no account, no uploading, no tracking. Turn off your internet (keep Wi-Fi on) and Bridge still works.',
+    a: 'No. Your clipboard, files, notifications and camera travel directly between your phone and your PC over your own Wi-Fi. Nothing is uploaded and nothing is tracked. The only thing stored online is your Bridge account (your name and email) so the app knows it is you. Once you are signed in, turn off your internet (keep Wi-Fi on) and Bridge still works.',
   },
   {
     q: 'Why do I tap “Sync Now” after copying?',
@@ -69,12 +69,12 @@ export const FAQS = [
     a: 'Only so your texts can show up on your computer with reply. You turn it on yourself in Settings, you can turn it off any time, and nothing is ever uploaded anywhere.',
   },
   {
-    q: 'Do I need an account? Are you tracking me?',
-    a: 'No account, no sign-in, no tracking in v1. Pairing is just a QR code on your PC screen scanned by your phone.',
+    q: 'Why do I sign in? Are you tracking me?',
+    a: 'You sign in once on your phone (one tap with Google, or email) so your Bridge account is ready for upcoming features, and so you can manage or delete it any time. There is no tracking, no ads and no analytics, and none of your clipboard, files or notifications ever reach our servers. Your PC needs no sign-in, and pairing is still just a QR code.',
   },
   {
     q: 'How is this different from Phone Link?',
-    a: 'Phone Link needs a Microsoft account and the internet. Bridge needs neither, just your Wi-Fi. It also does things Phone Link does not: send files either way, use your phone as a webcam or remote, and ring your phone even on silent.',
+    a: 'Phone Link routes your data through Microsoft and needs the internet. Bridge needs only your Wi-Fi after a one-time sign-in, and your data never leaves it. It also does things Phone Link does not: send files either way, use your phone as a webcam or remote, and ring your phone even on silent.',
   },
   {
     q: 'What do I need to run it?',
