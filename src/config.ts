@@ -46,13 +46,13 @@ export const WAITLIST_STORAGE_KEY = 'bridge-waitlist';
  *   Get-FileHash <file> -Algorithm SHA256
  */
 export const SITE = {
-  appVersion: '1.1.0',
-  androidVersionCode: '6',
+  appVersion: '1.2.0',
+  androidVersionCode: '7',
 
-  windowsInstaller: 'Bridge-Windows-1.1.0-Setup.exe',
-  windowsSize: '83.3 MB',
-  windowsSha256: '53FBCCFE016EC4C00A2543200B4A50D8C863DD649FFFB488C7BF453892A912B5',
-  windowsDownloadUrl: 'https://github.com/sairiteshdomakuntla/bridge-releases/releases/download/v1.0.0/Bridge-Windows-1.1.0-Setup.exe',
+  windowsInstaller: 'Bridge-Windows-1.2.0-Setup.exe',
+  windowsSize: '125.7 MB',
+  windowsSha256: '2AAE489BB20EFC1D7EA5381C5909FD453CF21D6DCAA236733EE44CAF55334D06',
+  windowsDownloadUrl: 'https://github.com/sairiteshdomakuntla/bridge-releases/releases/download/v1.2.0/Bridge-Windows-1.2.0-Setup.exe',
 
   // Android is distributed via Google Play — no APK download.
   androidDownloadUrl: 'https://play.google.com/store/apps/details?id=dev.sairitesh.bridge',
