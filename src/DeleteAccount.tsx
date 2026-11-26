@@ -43,8 +43,7 @@ export default function DeleteAccount() {
           <span className="legal-tag">Account</span>
           <h1>Delete your Bridge account</h1>
           <p className="legal-intro">
-            You can permanently delete your <b>Bridge</b> account (Android app <code>dev.sairitesh.bridge</code>,
-            developed by Sai Ritesh Domakuntla) at any time. Choose whichever option is easiest for you.
+            You can permanently delete your <b>Bridge</b> account at any time. Choose whichever option is easiest for you.
           </p>
         </header>
 
