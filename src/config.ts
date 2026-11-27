@@ -49,10 +49,10 @@ export const SITE = {
   appVersion: '1.2.0',
   androidVersionCode: '7',
 
-  windowsInstaller: 'Bridge-Windows-1.2.0-Setup.exe',
+  windowsInstaller: 'Bridge-Windows-1.2.1-Setup.exe',
   windowsSize: '125.7 MB',
-  windowsSha256: '2AAE489BB20EFC1D7EA5381C5909FD453CF21D6DCAA236733EE44CAF55334D06',
-  windowsDownloadUrl: 'https://github.com/sairiteshdomakuntla/bridge-releases/releases/download/v1.2.0/Bridge-Windows-1.2.0-Setup.exe',
+  windowsSha256: '2E7B842BFD8057AE9C8B95B28D32E870153F119F58368542B55DE48147E74605',
+  windowsDownloadUrl: 'https://github.com/sairiteshdomakuntla/bridge-releases/releases/download/v1.2.1/Bridge-Windows-1.2.1-Setup.exe',
 
   // Android is distributed via Google Play — no APK download.
   androidDownloadUrl: 'https://play.google.com/store/apps/details?id=dev.sairitesh.bridge',
