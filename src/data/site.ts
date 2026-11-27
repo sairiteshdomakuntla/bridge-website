@@ -90,7 +90,7 @@ export const FAQS = [
   },
   {
     q: 'The webcam is marked BETA in the app. Is that a big deal?',
-    a: 'Not a big deal, just honesty. The webcam is the newest feature, so the app labels it BETA while we tune it on more phone models and routers. Copy, files, notifications and remote are stable. If the camera is flaky on your setup, email your phone model to sairiteshdomakuntla@gmail.com and your report goes straight to the fix list.',
+    a: 'Not a big deal, just honesty. The webcam is the newest feature, so the app labels it BETA while we tune it on more phone models and routers. Copy, files, notifications and remote are stable. If the camera is flaky on your setup, email your phone model to hello@getbridge.live and your report goes straight to the fix list.',
   },
   {
     q: 'Is Bridge safe to install? My PC warned me.',

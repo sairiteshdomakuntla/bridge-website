@@ -429,7 +429,7 @@ export default function Privacy() {
           </p>
           <ul className="legal-list">
             <li><b>Developer:</b> Sai Ritesh Domakuntla</li>
-            <li><b>Email:</b> <a href="mailto:sairiteshdomakuntla@gmail.com">sairiteshdomakuntla@gmail.com</a></li>
+            <li><b>Email:</b> <a href="mailto:hello@getbridge.live">hello@getbridge.live</a></li>
             <li><b>Application Package:</b> <code>dev.sairitesh.bridge</code></li>
             <li><b>Official Website:</b> <a href="https://www.getbridge.live">https://www.getbridge.live</a></li>
           </ul>
@@ -442,7 +442,7 @@ export default function Privacy() {
             © 2026 Bridge ·{' '}
             <a href="/">Home</a> ·{' '}
             <a href="/permissions">Permissions</a> ·{' '}
-            <a href="mailto:sairiteshdomakuntla@gmail.com">Contact</a>
+            <a href="mailto:hello@getbridge.live">Contact</a>
           </p>
         </div>
       </footer>

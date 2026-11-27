@@ -59,7 +59,7 @@ export const SITE = {
 
   playStoreUrl: 'https://play.google.com/store/apps/details?id=dev.sairitesh.bridge',
   releasesUrl: '/download',
-  supportEmail: 'sairiteshdomakuntla@gmail.com',
+  supportEmail: 'hello@getbridge.live',
   websiteUrl: 'https://www.getbridge.live',
 } as const;
 
