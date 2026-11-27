@@ -20,7 +20,7 @@ export default function Privacy() {
 
   const handleCopyLink = () => {
     const url = window.location.origin.includes('localhost')
-      ? 'https://bridgeconnects.vercel.app/privacy'
+      ? 'https://www.getbridge.live/privacy'
       : `${window.location.origin}/privacy`;
     navigator.clipboard.writeText(url);
     setCopied(true);
@@ -58,7 +58,7 @@ export default function Privacy() {
           <div className="legal-meta-grid">
             <span className="legal-chip">Application: <b>Bridge</b> (<code>dev.sairitesh.bridge</code>)</span>
             <span className="legal-chip">Effective Date: <b>November 25, 2026</b></span>
-            <span className="legal-chip">Website: <a className="legal-chip-link" href="https://bridgeconnects.vercel.app">bridgeconnects.vercel.app</a></span>
+            <span className="legal-chip">Website: <a className="legal-chip-link" href="https://www.getbridge.live">getbridge.live</a></span>
           </div>
 
           <div className="legal-actions">
@@ -335,7 +335,7 @@ export default function Privacy() {
             </li>
             <li>
               <b>Delete Your Account (without the app):</b> If you no longer have the app installed, request deletion at{' '}
-              <a href="/delete-account">bridgeconnects.vercel.app/delete-account</a>. We delete the account within 30 days and confirm by email.
+              <a href="/delete-account">getbridge.live/delete-account</a>. We delete the account within 30 days and confirm by email.
             </li>
             <li>
               <b>Remove a Paired PC:</b> Inside the Bridge Android app, open the paired devices menu and tap <b>"Remove this PC"</b> (or "Unpair").
@@ -431,7 +431,7 @@ export default function Privacy() {
             <li><b>Developer:</b> Sai Ritesh Domakuntla</li>
             <li><b>Email:</b> <a href="mailto:sairiteshdomakuntla@gmail.com">sairiteshdomakuntla@gmail.com</a></li>
             <li><b>Application Package:</b> <code>dev.sairitesh.bridge</code></li>
-            <li><b>Official Website:</b> <a href="https://bridgeconnects.vercel.app">https://bridgeconnects.vercel.app</a></li>
+            <li><b>Official Website:</b> <a href="https://www.getbridge.live">https://www.getbridge.live</a></li>
           </ul>
         </section>
       </main>

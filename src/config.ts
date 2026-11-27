@@ -60,7 +60,7 @@ export const SITE = {
   playStoreUrl: 'https://play.google.com/store/apps/details?id=dev.sairitesh.bridge',
   releasesUrl: '/download',
   supportEmail: 'sairiteshdomakuntla@gmail.com',
-  websiteUrl: 'https://bridgeconnects.vercel.app',
+  websiteUrl: 'https://www.getbridge.live',
 } as const;
 
 /** Short, human-friendly fingerprint: ED3A5454…AA6ACA71 */
