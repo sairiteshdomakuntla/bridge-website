@@ -19,7 +19,6 @@ export default function Compare() {
               </tr>
             </thead>
             <tbody>
-              <tr><td>Sign-in</td><td className="bcol">One tap with Google, once</td><td>Microsoft account</td><td>None</td></tr>
               <tr><td>Works offline, no cloud relay</td><td className="bcol">Yes, after first sign-in</td><td>No, needs internet</td><td>Yes</td></tr>
               <tr><td>Pairing effort</td><td className="bcol">10-second scan</td><td>Sign-in, codes, retries</td><td>Manual accept both sides</td></tr>
               <tr><td>Clipboard text and images, both directions</td><td className="bcol">Yes</td><td>Text only, Samsung-limited</td><td>Yes</td></tr>

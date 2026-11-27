@@ -928,6 +928,8 @@ video.tour-video { display: block; width: 100%; border-radius: 10px; border: 1px
 .dl-card li::before { content: '✓'; color: var(--ok); font-weight: 700; position: absolute; left: 0; top: 9px; font-size: 13px; }
 .dl-os { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
 .dl-os .glyph { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; flex-shrink: 0; background: var(--wash); border: 1px solid var(--line); color: var(--ink); font-weight: 600; }
+.dl-smartscreen { margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: var(--ink-3); }
+.dl-smartscreen b { color: var(--ink-2); font-weight: 600; }
 .dl-note { margin-top: 32px; border-top: 1px solid var(--line); padding-top: 22px; font-size: 14px; color: var(--ink-2); max-width: 46em; }
 .dl-note b { color: var(--ink); }
 .dl-note ol { margin: 10px 0 0 18px; display: flex; flex-direction: column; gap: 6px; }

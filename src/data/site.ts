@@ -86,7 +86,7 @@ export const FAQS = [
   },
   {
     q: 'Meet only shows my built-in webcam, not Bridge Phone Camera. How do I fix it?',
-    a: 'Three steps, in order: 1) In the Bridge app on your PC, click Phone camera once and approve the Windows administrator prompt — that installs the webcam driver. 2) Fully quit and reopen Chrome or Edge (it only scans for cameras at startup). 3) In Meet, open Settings → Video and pick "Bridge Phone Camera". Tip: start the phone camera from the Bridge app before joining the call.',
+    a: 'Three steps, in order: 1) Make sure Bridge for Windows is up to date and open — it sets up the webcam driver by itself, no admin prompt. 2) Fully quit and reopen Chrome or Edge (it only scans for cameras at startup). 3) In Meet, open Settings → Video and pick "Bridge Phone Camera". Still missing? Click Phone camera in the Bridge app and choose Install Driver.',
   },
   {
     q: 'The webcam is marked BETA in the app. Is that a big deal?',
@@ -94,6 +94,6 @@ export const FAQS = [
   },
   {
     q: 'Is Bridge safe to install? My PC warned me.',
-    a: 'Yes. Android installs from Google Play, so it is scanned and verified. On Windows, that warning just means the app is new — Windows flags any new installer. As long as you downloaded from this site, on your own Wi-Fi, you are good. You can remove permissions or uninstall any time.',
+    a: 'Yes. The Android app comes from Google Play, which scans and verifies it. On Windows, the blue “Windows protected your PC” screen appears for apps that are new and not yet widely downloaded — it is not a virus warning. Click “More info”, check the app name, then click “Run anyway”. Only install the copy downloaded from this site. You can uninstall any time from Windows Settings → Apps.',
   },
 ];

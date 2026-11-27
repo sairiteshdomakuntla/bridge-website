@@ -28,6 +28,10 @@ function DownloadGrid() {
           <a className="btn btn-primary btn-block" href={SITE.windowsDownloadUrl} download={SITE.windowsInstaller}>
             <Download size={16} /> Download for Windows · {SITE.windowsSize}
           </a>
+          <p className="dl-smartscreen">
+            Windows may say <b>“Windows protected your PC”</b>. That is normal for new apps.
+            Click <b>More info</b>, then <b>Run anyway</b>.
+          </p>
         </div>
         <div className="dl-card reveal">
           <div className="dl-os">
