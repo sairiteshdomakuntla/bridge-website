@@ -26,9 +26,20 @@
   ],
   "rewrites": [
     {
+      "source": "/bridge-vs-phone-link",
+      "destination": "/bridge-vs-phone-link.html"
+    },
+    {
+      "source": "/bridge-vs-kde-connect",
+      "destination": "/bridge-vs-kde-connect.html"
+    },
+    {
+      "source": "/bridge-vs-pushbullet",
+      "destination": "/bridge-vs-pushbullet.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
-  ],
-  "cleanUrls": true
+  ]
 }
