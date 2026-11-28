@@ -25,7 +25,7 @@ Source: `android-continuity/PROTOCOL.md`, `DECISIONS.md`. Reference only.
 - Ring phone ~15 s at max volume even on silent + live battery (event-driven).
 - Pairing: QR holds IP + port + fresh 256-bit secret; everything after is
   AES-256-GCM over Socket.IO on port 4000. Keys in OS keychain / Keystore.
-- No account, no cloud, no tracking. Same Wi-Fi required.
+- Sign in once, direct Wi-Fi sync, no cloud relay, no tracking. Same Wi-Fi required.
 - Needs Windows 10/11 + Android 8.0+.
 - **Do not claim phone-as-microphone.** `mic-signal` is parked in the protocol.
 

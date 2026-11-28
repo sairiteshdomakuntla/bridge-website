@@ -94,7 +94,7 @@ export default function WaitlistForm() {
         <button className="btn btn-primary btn-block" type="submit" disabled={saving}>
           {saving ? 'Saving your spot…' : 'Join the waitlist'}
         </button>
-        <p className="wl-fine">No spam, no account. One email when your invite is ready.</p>
+        <p className="wl-fine">No spam. One email when your invite is ready.</p>
       </form>
     </div>
   );
