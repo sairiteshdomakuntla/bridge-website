@@ -3,16 +3,32 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "bridgeconnects.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "bridgeconnects.vercel.app"
+        }
+      ],
       "destination": "https://www.getbridge.live/:path*",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "getbridge.live" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "getbridge.live"
+        }
+      ],
       "destination": "https://www.getbridge.live/:path*",
       "permanent": true
     }
   ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "cleanUrls": true
 }

@@ -984,7 +984,7 @@ video.tour-video { display: block; width: 100%; border-radius: 10px; border: 1px
 
 /* ---------- footer ---------- */
 footer { margin-top: 120px; border-top: 1px solid var(--line); padding: 48px 0 36px; }
-.foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 32px; margin-bottom: 40px; }
+.foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr 1fr; gap: 32px; margin-bottom: 40px; }
 .foot-brand p { font-size: 13.5px; color: var(--ink-3); margin-top: 12px; max-width: 260px; }
 .foot-brand .foot-version { font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); }
 .foot-col h4 { font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.09em; color: var(--ink-3); margin-bottom: 14px; }

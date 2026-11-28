@@ -57,7 +57,7 @@ export default function Privacy() {
 
           <div className="legal-meta-grid">
             <span className="legal-chip">Application: <b>Bridge</b> (<code>dev.sairitesh.bridge</code>)</span>
-            <span className="legal-chip">Effective Date: <b>November 25, 2026</b></span>
+            <span className="legal-chip">Effective Date: <b>November 28, 2026</b></span>
             <span className="legal-chip">Website: <a className="legal-chip-link" href="https://www.getbridge.live">getbridge.live</a></span>
           </div>
 
@@ -371,6 +371,7 @@ export default function Privacy() {
             <li><b>No Analytics or Telemetry:</b> Bridge contains no user behavioral tracking or analytics libraries (e.g., No Firebase Analytics, Mixpanel, Segment, or Adjust).</li>
             <li><b>No Crash Reporting Services:</b> Bridge does not automatically upload crash logs or device metrics to external third-party services.</li>
             <li><b>Service Provider (Google Firebase):</b> Account sign-in and your account profile are handled by Google Firebase Authentication and Cloud Firestore, operated by Google LLC under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase Data Processing Terms</a>. Google sign-in is also processed under Google's <a href="https://policies.google.com/privacy">Privacy Policy</a>. Firebase receives only the account information in Section 3.6, and we use no other Firebase products (no Analytics, Crashlytics, or Cloud Messaging).</li>
+            <li><b>This Website:</b> getbridge.live (not the app) uses Vercel Web Analytics to count page views. It sets no cookies, does not follow you across other websites, and Vercel reports only aggregate numbers such as page views, referring sites and country. See <a href="https://vercel.com/docs/analytics/privacy-policy">Vercel's analytics privacy notice</a>.</li>
             <li><b>No Data Sharing or Selling:</b> We do not sell, rent, license, or disclose your personal information to third parties, marketers, or data brokers under any circumstances.</li>
           </ul>
         </section>

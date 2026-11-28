@@ -21,10 +21,10 @@ export default function Compare() {
             <tbody>
               <tr><td>Works offline, no cloud relay</td><td className="bcol">Yes, after first sign-in</td><td>No, needs internet</td><td>Yes</td></tr>
               <tr><td>Pairing effort</td><td className="bcol">10-second scan</td><td>Sign-in, codes, retries</td><td>Manual accept both sides</td></tr>
-              <tr><td>Clipboard text and images, both directions</td><td className="bcol">Yes</td><td>Text only, Samsung-limited</td><td>Yes</td></tr>
+              <tr><td>Clipboard text and images, both directions</td><td className="bcol">Yes, any Android 8+</td><td>Supported phones only, Android 10+</td><td>Yes</td></tr>
               <tr><td>Notification reply from PC, any app</td><td className="bcol">Yes</td><td>Mostly Samsung devices</td><td>Partial</td></tr>
               <tr><td>Trackpad, keyboard, media keys</td><td className="bcol">Yes</td><td>No</td><td>Partial, via plugins</td></tr>
-              <tr><td>Phone as PC webcam</td><td className="bcol">Yes, wireless HD</td><td>No</td><td>Via plugins</td></tr>
+              <tr><td>Phone as PC webcam</td><td className="bcol">Yes, wireless HD (beta)</td><td>Windows 11 only</td><td>Not built in</td></tr>
               <tr><td>Send files either way, original quality</td><td className="bcol">Yes, both directions</td><td>Photos only</td><td>Yes</td></tr>
               <tr><td>Ring phone on silent, live battery</td><td className="bcol">Yes</td><td>No</td><td>Partial</td></tr>
               <tr><td>Every permission documented</td><td className="bcol">This page</td><td>No</td><td>No</td></tr>
@@ -32,6 +32,9 @@ export default function Compare() {
             </tbody>
           </table>
         </div>
+        <p className="stat-note reveal">
+          In depth: <a href="/bridge-vs-phone-link">Bridge vs Phone Link</a> · <a href="/bridge-vs-kde-connect">Bridge vs KDE Connect</a> · <a href="/bridge-vs-pushbullet">Bridge vs Pushbullet</a>
+        </p>
       </div>
     </section>
   );

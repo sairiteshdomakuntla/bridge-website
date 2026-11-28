@@ -20,7 +20,6 @@ export default function Footer() {
             <Link to="/features">Features</Link>
             <Link to="/tour">Tour</Link>
             <Link to="/setup">How it works</Link>
-            {!IS_WAITLIST && <Link to="/love">Reviews</Link>}
           </div>
           <div className="foot-col">
             <h4>Trust</h4>
@@ -28,6 +27,12 @@ export default function Footer() {
             <Link to="/permissions">Permissions</Link>
             {!IS_WAITLIST && <Link to="/compare">Comparison</Link>}
             <Link to="/faq">FAQ</Link>
+          </div>
+          <div className="foot-col">
+            <h4>Compare</h4>
+            <a href="/bridge-vs-phone-link">vs Phone Link</a>
+            <a href="/bridge-vs-kde-connect">vs KDE Connect</a>
+            <a href="/bridge-vs-pushbullet">vs Pushbullet</a>
           </div>
           <div className="foot-col">
             <h4>Get</h4>
