@@ -987,6 +987,9 @@ footer { margin-top: 120px; border-top: 1px solid var(--line); padding: 48px 0 3
 .foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr 1fr; gap: 32px; margin-bottom: 40px; }
 .foot-brand p { font-size: 13.5px; color: var(--ink-3); margin-top: 12px; max-width: 260px; }
 .foot-brand .foot-version { font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); }
+.foot-brand .foot-badge { display: inline-block; margin-top: 16px; opacity: 0.85; transition: opacity 0.15s; }
+.foot-brand .foot-badge:hover { opacity: 1; }
+.foot-brand .foot-badge img { display: block; height: auto; }
 .foot-col h4 { font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.09em; color: var(--ink-3); margin-bottom: 14px; }
 .foot-col a { display: block; font-size: 14px; color: var(--ink-2); text-decoration: none; margin-bottom: 9px; }
 .foot-col a:hover { color: var(--ink); }
