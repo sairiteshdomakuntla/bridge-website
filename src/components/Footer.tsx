@@ -14,36 +14,6 @@ export default function Footer() {
             </Link>
             <p>Your phone and PC, finally in sync. Private by design.</p>
             <p className="foot-version">v{SITE.appVersion} · free · LAN-only sync</p>
-            <div className="foot-badges">
-              <a
-                className="foot-badge"
-                href="https://startuporbit.app/product/bridge-launch"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <img
-                  src="https://startuporbit.app/api/badge/bridge-launch.svg"
-                  alt="Featured on StartupOrbit"
-                  width="160"
-                  height="43"
-                  loading="lazy"
-                />
-              </a>
-              <a
-                className="foot-badge"
-                href="https://www.scrolllaunch.com/products/bridge?ref=badge"
-                target="_blank"
-                rel="noopener"
-              >
-                <img
-                  src="https://www.scrolllaunch.com/api/badge/bridge"
-                  alt="Featured on ScrollLaunch"
-                  width="176"
-                  height="38"
-                  loading="lazy"
-                />
-              </a>
-            </div>
           </div>
           <div className="foot-col">
             <h4>Product</h4>
@@ -84,6 +54,36 @@ export default function Footer() {
         </div>
         <div className="foot-base">
           <span>© 2026 Bridge.</span>
+          <div className="foot-badges">
+            <a
+              className="foot-badge"
+              href="https://startuporbit.app/product/bridge-launch"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <img
+                src="https://startuporbit.app/api/badge/bridge-launch.svg"
+                alt="Featured on StartupOrbit"
+                width="133"
+                height="36"
+                loading="lazy"
+              />
+            </a>
+            <a
+              className="foot-badge"
+              href="https://www.scrolllaunch.com/products/bridge?ref=badge"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="https://www.scrolllaunch.com/api/badge/bridge"
+                alt="Featured on ScrollLaunch"
+                width="165"
+                height="36"
+                loading="lazy"
+              />
+            </a>
+          </div>
           <span style={{ display: 'flex', gap: 16, flexWrap: 'wrap' }}>
             <Link to="/privacy">Privacy Policy</Link>
             <Link to="/delete-account">Delete account</Link>
