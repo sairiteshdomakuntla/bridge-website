@@ -63,7 +63,8 @@
     <script defer src="/_vercel/insights/script.js"></script>
   </head>
   <body>
-    <div id="root"></div>
+    <!-- Static copy for crawlers that don't run JS; React replaces #root's content on load and the real footer shows the same badge. -->
+    <div id="root"><footer><a href="https://startuporbit.app/product/bridge-launch" target="_blank"><img src="https://startuporbit.app/api/badge/bridge-launch.svg" alt="Featured on StartupOrbit" width="200" height="54" /></a></footer></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
